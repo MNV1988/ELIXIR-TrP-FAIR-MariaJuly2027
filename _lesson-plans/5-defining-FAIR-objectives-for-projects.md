@@ -159,13 +159,8 @@ activities:
       learning_outcomes:
         - 1
   during:
-    - title: DMP lecture
+    - title: DMP Lecture
       description: >-
-        #### DMP lecture
-
-
-
-
         For this part you can use the available lecture in this Zenodo record:
 
 
@@ -180,8 +175,6 @@ activities:
     - title: Evaluating a DMP template
       description: >-
         #### **Browse the Template**
-
-
 
 
         Review the provided DMP template and identify its main, high-level
